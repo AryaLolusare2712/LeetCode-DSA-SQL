@@ -245,6 +245,3 @@ This repository documents my journey of solving LeetCode problems using **Python
 | [0056-merge-intervals](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
