@@ -1,29 +1,5 @@
 # DSA Journey with Python
 
-## Installation
-
-Clone the repository and run an individual Python solution from its problem folder:
-
-```bash
-git clone https://github.com/AryaLolusare2712/DSA-Journey-Python.git
-cd DSA-Journey-Python
-python path/to/solution.py
-```
-
-## Project contribution
-
-Offers a structured, Python-first path through common data-structures-and-algorithms problems for consistent practice and revision.
-
-## Learning architecture
-
-```mermaid
-flowchart LR
-  T[Topic roadmap] --> C[Concept explanations]
-  C --> I[Python implementations]
-  I --> P[Practice problems]
-  P --> R[Progress and revision]
-```
-
 This repository documents my journey of solving LeetCode problems using **Python**. Each accepted submission adds to my growing collection of coding solutions and helps me practice algorithmic thinking.
 
 - **Language:** Python
