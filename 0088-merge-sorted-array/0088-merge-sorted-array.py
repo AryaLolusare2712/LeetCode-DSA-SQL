@@ -7,17 +7,17 @@ class Solution(object):
         :type n: int
         :rtype: None Do not return anything, modify nums1 in-place instead.
         """
-        nums = []
-
+        result = []
+        
         if m > 0:
             for i in range(m):
-                nums.append(nums1[i])
+                result.append(nums1[i])
         
         if n > 0:
             for i in range(n):
-                nums.append(nums2[i])
+                result.append(nums2[i])
 
-        nums.sort()
+        result.sort()
 
-        for i in range(len(nums)):
-            nums1[i] = nums[i]
+        for i in range(len(result)):
+            nums1[i] = result[i]
