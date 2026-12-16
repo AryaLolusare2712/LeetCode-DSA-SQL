@@ -248,5 +248,9 @@ This repository documents my journey of solving LeetCode problems using **Python
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0056-merge-intervals) |
+## Database
+|  |
+| ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0570-managers-with-at-least-5-direct-reports) |
 <!---LeetCode Topics End-->
 
