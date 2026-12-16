@@ -31,6 +31,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0217-contains-duplicate) |
@@ -110,6 +111,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | [0125-valid-palindrome](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0143-reorder-list) |
+| [0189-rotate-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0283-move-zeroes) |
 ## Counting
 |  |
@@ -144,6 +146,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | ------- |
 | [0066-plus-one](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0371-sum-of-two-integers) |
