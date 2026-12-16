@@ -6,6 +6,6 @@ class Solution(object):
         """
         count = Counter(nums)
 
-        for num in set(nums):
-            if count[num] > len(nums) // 2:
-                return num
+        for i in count:
+            if count[i] > len(nums) // 2:
+                return i
