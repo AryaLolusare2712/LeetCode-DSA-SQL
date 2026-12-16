@@ -252,5 +252,6 @@ This repository documents my journey of solving LeetCode problems using **Python
 |  |
 | ------- |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0570-managers-with-at-least-5-direct-reports) |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 <!---LeetCode Topics End-->
 
