@@ -5,7 +5,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 - **Language:** Python
 - **Platform:** LeetCode
 - **Sync:** LeetCode to GitHub
-- **Focus:** Data Structures, Algorithms and Interview Preparation
+- **Focus:** Data Structures, Algorithms, Database Management and Interview Preparation
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
