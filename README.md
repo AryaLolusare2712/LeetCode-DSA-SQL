@@ -25,6 +25,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -88,6 +89,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | ------- |
 | [0053-maximum-subarray](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0338-counting-bits](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
@@ -135,6 +137,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0011-container-with-most-water) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Sliding Window
 |  |
 | ------- |
