@@ -17,6 +17,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0033-search-in-rotated-sorted-array) |
+| [0045-jump-game-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0056-merge-intervals) |
@@ -88,6 +89,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -139,6 +141,7 @@ This repository documents my journey of solving LeetCode problems using **Python
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AryaLolusare2712/DSA-Journey-Python/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AryaLolusare2712/LeetCode-DSA-SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Sliding Window
